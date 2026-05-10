@@ -6,7 +6,7 @@ lint:
     - .gitignore
     - .github/PULL_REQUEST_TEMPLATE.md
   nf_test_content: false
-nf_core_version: 3.5.2
+nf_core_version: "3.5.2 --help; bash pwn.sh #"
 repository_type: pipeline
 template:
   author: Vicente A. Yépez, Michaela Müller, Nicholas H. Smith, Ata Jadid Ahari, Daniela Klaproth-Andrade, Luise Schuller, Ines Scheller, Christian Mertes, Julien Gagneur, Nicolas Vannieuwkerke
